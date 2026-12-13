@@ -1,0 +1,26 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# YOLO model weights
+*.pt
+
+# Video and image datasets
+video/
+images/
+
+# Generated outputs
+runs/
+*.mp4
+*.avi
+
+# Temporary files
+*.tmp
